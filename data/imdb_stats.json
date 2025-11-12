@@ -1,0 +1,24 @@
+{
+  "vocab_size_requested": 10000,
+  "vocab_size_built": 10002,
+  "train_stats": {
+    "num_texts": 25000,
+    "avg_len": 239.83976,
+    "median_len": 179.0,
+    "p90_len": 469.0,
+    "max_len": 1873
+  },
+  "test_stats": {
+    "num_texts": 25000,
+    "avg_len": 239.36308,
+    "median_len": 180.0,
+    "p90_len": 466.0,
+    "max_len": 2525
+  },
+  "special_tokens": {
+    "<PAD>": 0,
+    "<UNK>": 1
+  },
+  "text_col": "review",
+  "label_col": "sentiment"
+}

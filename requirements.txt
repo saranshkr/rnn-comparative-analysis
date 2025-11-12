@@ -1,0 +1,23 @@
+# Core dependencies
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.5.0
+
+# Deep Learning (CPU-only)
+torch>=2.2.0
+torchvision>=0.17.0
+torchaudio>=2.2.0
+
+# NLP utilities
+nltk>=3.9.0
+
+# Progress bars and plotting
+tqdm>=4.66.0
+matplotlib>=3.9.0
+
+# Optional utilities
+pyyaml>=6.0.1     # for configs (optional)
+seaborn>=0.13.0   # for prettier plots
+
+# Reproducibility and IO
+joblib>=1.3.0

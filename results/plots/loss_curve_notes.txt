@@ -1,0 +1,37 @@
+Loss Curves Generated:
+BEST by F1: run_id=LSTM_relu_adam_seq100_noclip_dp0.3_hs64_nl2_ep8_bs32_seed42
+model                                  LSTM
+activation                             relu
+optimizer                              adam
+seq_len                                 100
+grad_clip                                 0
+dropout                                 0.3
+hidden_size                              64
+num_layers                                2
+batch_size                               32
+epochs                                    8
+train_time_epoch_sec              17.461782
+accuracy                            0.81532
+f1_macro                           0.815309
+seed                                     42
+timestamp               2025-11-11 16:07:52
+
+WORST by F1: run_id=LSTM_relu_sgd_seq50_noclip_dp0.3_hs64_nl2_ep8_bs32_seed42
+model                                  LSTM
+activation                             relu
+optimizer                               sgd
+seq_len                                  50
+grad_clip                                 0
+dropout                                 0.3
+hidden_size                              64
+num_layers                                2
+batch_size                               32
+epochs                                    8
+train_time_epoch_sec               8.311843
+accuracy                            0.50044
+f1_macro                            0.49774
+seed                                     42
+timestamp               2025-11-11 16:02:08
+
+[OK] Saved: results/plots/loss_curve_best.png
+[OK] Saved: results/plots/loss_curve_worst.png
